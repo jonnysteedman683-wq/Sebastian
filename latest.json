@@ -8,7 +8,7 @@
   "pr_previews": [],
   "escalation_reasons": [],
   "report_type": "repo_change_report",
-  "seq": 189,
+  "seq": 190,
   "source_bot": "GROK-WATCHER",
   "target_bot": "CO-ORDINATOR-BOT",
   "repo": "jonnysteedman683-wq/Sebastian",
@@ -17,7 +17,7 @@
     "from_sha": "f6eb51ad54808f6b86bf0f98e14194890682fa35",
     "to_sha": "f6eb51ad54808f6b86bf0f98e14194890682fa35"
   },
-  "generated_at": "2026-12-03T21:16:39Z",
+  "generated_at": "2026-12-04T10:53:14Z",
   "version": {
     "before": "0.1.0",
     "after": "0.1.0"
@@ -68,5 +68,5 @@
   "risk_score": 0,
   "escalate": false,
   "priority": "LOW",
-  "signature": "fd8d44b5cf106d7e5cd27597e6e3e477a5393e11aa214cd098ca9061cae395db"
+  "signature": "1ae01769ef110fba0c6f8144ae453871a000439c30c3d80d0090dab013e2f710"
 }
