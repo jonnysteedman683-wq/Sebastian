@@ -1,6 +1,14 @@
 {
-  "report_type": "canary",
-  "seq": 194,
+  "summary": "No changes in last 24h; head = f6eb51a",
+  "changes": [],
+  "prs": [],
+  "security_alerts": [],
+  "breaking_changes": [],
+  "open_questions": [],
+  "pr_previews": [],
+  "escalation_reasons": [],
+  "report_type": "repo_change_report",
+  "seq": 195,
   "source_bot": "GROK-WATCHER",
   "target_bot": "CO-ORDINATOR-BOT",
   "repo": "jonnysteedman683-wq/Sebastian",
@@ -9,22 +17,12 @@
     "from_sha": "f6eb51ad54808f6b86bf0f98e14194890682fa35",
     "to_sha": "f6eb51ad54808f6b86bf0f98e14194890682fa35"
   },
-  "generated_at": "2026-12-07T03:30:31Z",
-  "priority": "HIGH",
-  "escalate": true,
-  "escalation_reasons": [
-    "CANARY - test only, no action needed"
-  ],
+  "generated_at": "2026-12-08T07:22:03Z",
   "version": {
     "before": "0.1.0",
     "after": "0.1.0"
   },
   "ci_status": "unknown",
-  "summary": "Weekly canary.",
-  "changes": [],
-  "prs": [],
-  "security_alerts": [],
-  "breaking_changes": [],
   "capability_inventory": {
     "tools": [
       "edit_file",
@@ -62,13 +60,13 @@
     ],
     "default_model": "claude-sonnet-5-5"
   },
-  "open_questions": [],
-  "risk_score": 0,
   "capability_diff": {
     "added": [],
     "removed": [],
     "changed": []
   },
-  "pr_previews": [],
-  "signature": "a1345a0114a82eec2fc70395f7c58db1f8f0d45aa0b2db2203ca33d01538bf60"
+  "risk_score": 0,
+  "escalate": false,
+  "priority": "LOW",
+  "signature": "0b68f8eba7e59b26ae935c50ece47c3e9232e001f828f7929bd2310c10149f1f"
 }
